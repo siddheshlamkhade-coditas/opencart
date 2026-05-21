@@ -1,0 +1,20 @@
+2026-04-30 10:21:23 [main] INFO  testCases.AccountRegistrationTest - ****Starting TC001_Account_Registration_Test****
+2026-04-30 10:21:24 [main] INFO  testCases.AccountRegistrationTest - ****clicked on myaccount****
+2026-04-30 10:21:24 [main] INFO  testCases.AccountRegistrationTest - ****clicked on register button****
+2026-04-30 10:32:28 [main] INFO  testCases.AccountRegistrationTest - ****Starting TC001_Account_Registration_Test****
+2026-04-30 10:32:28 [main] INFO  testCases.AccountRegistrationTest - ****clicked on myaccount****
+2026-04-30 10:32:29 [main] INFO  testCases.AccountRegistrationTest - ****clicked on register button****
+2026-04-30 10:35:08 [main] INFO  testCases.AccountRegistrationTest - ****Starting TC001_Account_Registration_Test****
+2026-04-30 10:35:09 [main] INFO  testCases.AccountRegistrationTest - ****clicked on myaccount****
+2026-04-30 10:35:11 [main] INFO  testCases.AccountRegistrationTest - ****clicked on register button****
+2026-04-30 10:35:38 [main] INFO  testCases.LoginTest - ****Starting TC_002_Login Test****
+2026-04-30 10:35:50 [main] INFO  testCases.LoginTest - ****Starting TC_002_Login Test****
+2026-04-30 10:35:53 [main] INFO  testCases.LoginTest - ****Finished TC_002_Login Test****
+2026-04-30 10:35:53 [main] INFO  testCases.LoginTest - ****Starting TC_002_Login Test****
+2026-04-30 10:36:04 [main] INFO  testCases.LoginTest - ****Starting TC_002_Login Test****
+2026-04-30 10:36:14 [main] INFO  testCases.LoginTest - ****Starting TC_002_Login Test****
+2026-04-30 10:45:05 [main] INFO  testCases.AccountRegistrationTest - ****Starting TC001_Account_Registration_Test****
+2026-04-30 10:45:06 [main] INFO  testCases.AccountRegistrationTest - ****clicked on myaccount****
+2026-04-30 10:45:08 [main] INFO  testCases.AccountRegistrationTest - ****clicked on register button****
+2026-04-30 10:45:19 [main] INFO  testCases.LoginTest - ****Starting TC_002_Login Test****
+2026-04-30 10:45:22 [main] INFO  testCases.LoginTest - ****Finished TC_002_Login Test****
